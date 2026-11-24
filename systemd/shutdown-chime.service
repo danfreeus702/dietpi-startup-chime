@@ -1,0 +1,10 @@
+[Unit]
+Description=Shutdown chime
+DefaultDependencies=no
+Before=shutdown.target reboot.target halt.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/chime-play.sh shutdown
+TimeoutStartSec=40
+[Install]
+WantedBy=shutdown.target reboot.target halt.target

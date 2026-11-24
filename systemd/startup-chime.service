@@ -1,0 +1,10 @@
+[Unit]
+Description=Startup chime
+After=multi-user.target
+[Service]
+Type=oneshot
+ExecStartPre=/bin/sleep 3
+ExecStart=/usr/local/bin/chime-play.sh start
+TimeoutStartSec=40
+[Install]
+WantedBy=multi-user.target
