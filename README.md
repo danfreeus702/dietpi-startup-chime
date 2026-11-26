@@ -57,3 +57,11 @@ sudo systemctl daemon-reload
 Playback runs as root because the `dietpi` user may not be in the `audio` group.
 
 License: MIT for the code in this repository. Audio files remain under their original copyright.
+
+## Support this work
+
+If this project helped you, consider supporting the journey. Contributions help cover lab hardware, hosting, and future open-source networking and security work.
+
+![PayPal QR code to support Daniel Freeman's open-source projects](assets/paypal-qr.png)
+
+Scan the code with your phone camera or the PayPal app. Thank you!
